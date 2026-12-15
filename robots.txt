@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bronsonfarque.github.io/sitemap.xml

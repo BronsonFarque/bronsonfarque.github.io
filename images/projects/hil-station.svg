@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 500">
+  <defs>
+    <linearGradient id="base" x2=".85" y2="1"><stop stop-color="#1b3955"/><stop offset="1" stop-color="#0a172a"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 28V0H28" fill="none" stroke="#466484" stroke-width="1"/></pattern>
+    <linearGradient id="pcb" x2=".8" y2="1"><stop stop-color="#42869f"/><stop offset=".65" stop-color="#215574"/><stop offset="1" stop-color="#245f80"/></linearGradient>
+    <linearGradient id="metal" x2=".9" y2=".3"><stop stop-color="#8397a2"/><stop offset=".4" stop-color="#e9f0ed"/><stop offset="1" stop-color="#7b939f"/></linearGradient>
+    <pattern id="pins" width="11" height="11" patternUnits="userSpaceOnUse"><rect width="11" height="11" fill="#182632" stroke="#42515d"/><rect x="3" y="3" width="5" height="5" fill="#c39446"/><rect x="3" y="3" width="4" height="4" fill="#f9da93"/></pattern>
+    <pattern id="legs" width="7" height="14" patternUnits="userSpaceOnUse"><rect x="1" width="4" height="14" fill="url(#metal)"/></pattern>
+    <g id="pad"><rect x="-9" y="-4" width="18" height="8" rx="2" fill="url(#metal)"/><rect x="-5" y="-4" width="10" height="8" fill="#262f3b"/></g>
+    <g id="bolt"><circle r="10" fill="#bbcdce"/><circle r="6.5" fill="#192737"/></g>
+    <g id="chip"><rect x="-63" y="-63" width="126" height="126" rx="6" fill="#121c29"/><rect x="-62" y="-65" width="124" height="124" rx="5" fill="#273441" stroke="#495665" stroke-width="2"/><circle cx="-51" cy="-54" r="4" fill="#172532"/>
+     <rect x="-49" y="-78" width="98" height="13" fill="url(#legs)" transform="rotate(0)"/><rect x="-49" y="-78" width="98" height="13" fill="url(#legs)" transform="rotate(90)"/><rect x="-49" y="-78" width="98" height="13" fill="url(#legs)" transform="rotate(180)"/><rect x="-49" y="-78" width="98" height="13" fill="url(#legs)" transform="rotate(270)"/>
+    </g>
+    <filter id="shadow" width="150%" height="160%" x="-25%" y="-20%"><feDropShadow dx="3" dy="16" stdDeviation="14" flood-opacity=".58"/></filter>
+  </defs>
+  <rect width="860" height="500" fill="url(#base)"/><rect width="860" height="500" fill="url(#grid)" opacity=".7"/>
+  <g stroke-width="4" fill="none" stroke-linejoin="round">
+    <path d="M-5 164h45V92h65v72h49V92h66v72h74V92h60v72h110V92h74v72h68V92h84v72h73V92h72v72h32" stroke="#67cbff"/>
+    <path d="M-5 245q40-96 80 0t80 0t80 0t80 0t80 0t80 0t80 0t80 0t80 0t80 0t80 0" stroke="#6ae2c2"/>
+    <path d="M-8 397h60v-66h30v66h65v-66h30v66h65v-66h30v66h65v-66h30v66h65v-66h30v66h65v-66h30v66h65v-66h30v66h65v-66h30v66h65v-66h30v66h65" stroke="#ebb864"/>
+  </g>
+  <g transform="translate(422 246) rotate(-17) scale(1 .9)" filter="url(#shadow)">
+    <rect x="-207" y="-151" rx="16" width="414" height="330" fill="#0d2c40"/>
+    <rect x="-207" y="-162" rx="16" width="414" height="330" fill="url(#pcb)" stroke="#77a4b9" stroke-width="3"/>
+    <g transform="scale(1 1)">
+      <use href="#bolt" x="-187" y="140"/><use href="#bolt" x="186" y="140"/>
+      <rect x="-158" y="116" width="319" height="34" fill="#16222e" rx="2"/>
+      <rect x="-154" y="110" width="308" height="33" fill="url(#pins)"/>
+      <path d="M-34 24v40l-56 31v15" stroke="#7fbace" stroke-width="1.9" fill="none" opacity=".65"/><path d="M-26 24v36l-41 35v15" stroke="#7fbace" stroke-width="1.9" fill="none" opacity=".65"/><path d="M-18 24v32l-26 39v15" stroke="#7fbace" stroke-width="1.9" fill="none" opacity=".65"/><path d="M-10 24v28l-11 43v15" stroke="#7fbace" stroke-width="1.9" fill="none" opacity=".65"/><path d="M-2 24v24l4 47v15" stroke="#7fbace" stroke-width="1.9" fill="none" opacity=".65"/><path d="M6 24v20l19 51v15" stroke="#7fbace" stroke-width="1.9" fill="none" opacity=".65"/><path d="M14 24v16l34 55v15" stroke="#7fbace" stroke-width="1.9" fill="none" opacity=".65"/><path d="M22 24v12l49 59v15" stroke="#7fbace" stroke-width="1.9" fill="none" opacity=".65"/><path d="M30 24v8l64 63v15" stroke="#7fbace" stroke-width="1.9" fill="none" opacity=".65"/>
+      <use href="#pad" x="110" y="86"/><use href="#pad" x="-104" y="48"/><use href="#pad" x="130" y="86"/><use href="#pad" x="-104" y="61"/><use href="#pad" x="150" y="86"/><use href="#pad" x="-104" y="74"/><use href="#pad" x="170" y="86"/><use href="#pad" x="-104" y="87"/>
+      <use href="#chip" transform="translate(139 44) scale(.38)"/></g><g transform="scale(1 -1)">
+      <use href="#bolt" x="-187" y="140"/><use href="#bolt" x="186" y="140"/>
+      <rect x="-158" y="116" width="319" height="34" fill="#16222e" rx="2"/>
+      <rect x="-154" y="110" width="308" height="33" fill="url(#pins)"/>
+      <path d="M-34 24v40l-56 31v15" stroke="#7fbace" stroke-width="1.9" fill="none" opacity=".65"/><path d="M-26 24v36l-41 35v15" stroke="#7fbace" stroke-width="1.9" fill="none" opacity=".65"/><path d="M-18 24v32l-26 39v15" stroke="#7fbace" stroke-width="1.9" fill="none" opacity=".65"/><path d="M-10 24v28l-11 43v15" stroke="#7fbace" stroke-width="1.9" fill="none" opacity=".65"/><path d="M-2 24v24l4 47v15" stroke="#7fbace" stroke-width="1.9" fill="none" opacity=".65"/><path d="M6 24v20l19 51v15" stroke="#7fbace" stroke-width="1.9" fill="none" opacity=".65"/><path d="M14 24v16l34 55v15" stroke="#7fbace" stroke-width="1.9" fill="none" opacity=".65"/><path d="M22 24v12l49 59v15" stroke="#7fbace" stroke-width="1.9" fill="none" opacity=".65"/><path d="M30 24v8l64 63v15" stroke="#7fbace" stroke-width="1.9" fill="none" opacity=".65"/>
+      <use href="#pad" x="110" y="86"/><use href="#pad" x="-104" y="48"/><use href="#pad" x="130" y="86"/><use href="#pad" x="-104" y="61"/><use href="#pad" x="150" y="86"/><use href="#pad" x="-104" y="74"/><use href="#pad" x="170" y="86"/><use href="#pad" x="-104" y="87"/>
+      <use href="#chip" transform="translate(139 44) scale(.38)"/></g>
+    <use href="#chip" transform="translate(1 0) rotate(45)"/>
+    <g transform="translate(-190 -38)"><rect y="5" width="72" height="76" x="-32" rx="5" fill="#0f3546"/><rect width="72" height="75" x="-32" rx="4" fill="url(#metal)"/><path d="M-23 0v75M28 0v75" stroke="#496279" stroke-width="3"/></g>
+    <rect x="-186" y="-95" width="50" height="32" rx="5" fill="#1b2935"/><rect x="-183" y="-92" width="44" height="26" rx="5" fill="#dae7ec"/><circle cx="-161" cy="-79" r="10" fill="#246fb5"/>
+    <rect x="-180" y="62" width="46" height="23" rx="11.5" fill="url(#metal)"/>
+    <rect x="-108" y="-10" width="24" height="12" rx="3" fill="#9fffaa" stroke="#d7ffe3"/>
+    <rect x="-108" y="14" width="24" height="12" rx="3" fill="#f7a24f"/>
+    <use href="#pad" x="186" y="-34"/><use href="#pad" x="186" y="-20"/><use href="#pad" x="186" y="-6"/><use href="#pad" x="186" y="8"/><use href="#pad" x="186" y="22"/><use href="#pad" x="186" y="36"/>
+    <text font-family="monospace" font-size="17" fill="#cfdee2" text-anchor="middle" y="4">STM32</text>
+  </g></svg>
